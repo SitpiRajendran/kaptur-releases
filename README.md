@@ -37,6 +37,8 @@ Freeware : gratuit à l'usage, redistribution de l'installeur officiel non modif
 
 Kaptur est gratuit. Un don libre aide à financer la signature de l'appli et les nouvelles fonctions : [ko-fi.com/sitpi](https://ko-fi.com/sitpi).
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P4F32BYW5C)
+
 ## Contact
 
 contact@getkaptur.app · © Sitpi Corp.
@@ -58,3 +60,5 @@ Windows may show a SmartScreen warning on first launch because the app is not ye
 Freeware: free to use; redistribution of the official, unmodified installer is allowed. See the [license agreement](https://getkaptur.app/eula.html).
 
 Support: Kaptur is free. An optional donation helps pay for app signing and new features: [ko-fi.com/sitpi](https://ko-fi.com/sitpi).
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P4F32BYW5C)
