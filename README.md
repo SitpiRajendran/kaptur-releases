@@ -33,6 +33,10 @@ Get-FileHash .\Kaptur-x64-setup.exe -Algorithm SHA256
 
 Freeware : gratuit à l'usage, redistribution de l'installeur officiel non modifié autorisée. Voir le [contrat de licence](https://getkaptur.app/eula.html).
 
+## Soutenir
+
+Kaptur est gratuit. Un don libre aide à financer la signature de l'appli et les nouvelles fonctions : [ko-fi.com/sitpi](https://ko-fi.com/sitpi).
+
 ## Contact
 
 contact@getkaptur.app · © Sitpi Corp.
@@ -52,3 +56,5 @@ Direct downloads: [x64](https://github.com/SitpiRajendran/kaptur-releases/releas
 Windows may show a SmartScreen warning on first launch because the app is not yet signed with a paid certificate: click *More info*, then *Run anyway*.
 
 Freeware: free to use; redistribution of the official, unmodified installer is allowed. See the [license agreement](https://getkaptur.app/eula.html).
+
+Support: Kaptur is free. An optional donation helps pay for app signing and new features: [ko-fi.com/sitpi](https://ko-fi.com/sitpi).
